@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Ice Fish Puzzle</string>
+    <string name="play">Play</string>
+    <string name="statistics">Statistics</string>
+    <string name="privacy_policy">Privacy Policy</string>
+    <string name="select_level">Select Level</string>
+    <string name="back">Back</string>
+    <string name="reset">Reset</string>
+    <string name="level_placeholder">Level 1</string>
+    <string name="time_placeholder">Time: 00:00</string>
+    <string name="moves_placeholder">Moves: 0</string>
+    <string name="total_stars">Total Stars</string>
+    <string name="levels_completed">Levels Completed</string>
+    <string name="total_attempts">Total Attempts</string>
+    <string name="best_time">Best Time</string>
+    <string name="best_moves">Best Moves</string>
+    <string name="attempts">Attempts</string>
+    <string name="completed">Completed</string>
+    <string name="not_completed">Not Completed</string>
+    <string name="level_complete">Level Complete!</string>
+    <string name="next_level">Next Level</string>
+    <string name="level_select">Level Select</string>
+    <string name="exit_level">Exit Level?</string>
+    <string name="progress_lost">Your progress will be lost.</string>
+    <string name="exit">Exit</string>
+    <string name="continue_game">Continue</string>
+    <string name="press_back_exit">Press back again to exit</string>
+    <string name="easy">Easy</string>
+    <string name="medium">Medium</string>
+    <string name="hard">Hard</string>
+</resources>
